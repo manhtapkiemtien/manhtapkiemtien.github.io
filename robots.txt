@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manhtapkiemtien.github.io/sitemap.xml
